@@ -1081,19 +1081,12 @@ body {
 .timeline {
   width: 1200px;
   max-width: 100%;
-  height: 530px;
+  height: 260px;
   position: relative;
   margin: 0 auto;
 }
 .timeline::after {
-  content: "";
-  position: absolute;
-  left: 599px;
-  top: 139px;
-  width: 2px;
-  height: 290px;
-  border-left: 2px dashed rgba(255, 255, 255, 0.20);
-  pointer-events: none;
+  display: none;
 }
 .spine, .spine-2, .spine-3, .spine-4, .spine-5, .spine-6, .spine-7, .spine-8, .spine-9, .spine-10, .spine-11, .spine-12, .spine-13, .spine-14, .spine-15, .spine-16, .spine-17 {
   position: absolute;
